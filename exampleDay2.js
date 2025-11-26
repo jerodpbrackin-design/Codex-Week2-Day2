@@ -4,7 +4,7 @@ let feedbackComments = [""]; //1 to 5 where 5 is excellent
 let satisfactionRatings = [0];
 
 const numberOfRatings = parseInt(
-  prompt("How many ratings do you want to enter? "),
+  prompt("How many ratings would you like to enter? "),
   10
 );
 
